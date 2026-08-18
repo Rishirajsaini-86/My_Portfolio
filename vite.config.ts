@@ -6,7 +6,7 @@ import {defineConfig, loadEnv} from 'vite';
 export default defineConfig(({mode}) => {
   const env = loadEnv(mode, '.', '');
   return {
-    base: '/my_portfolio_f',
+    base: './',
 
     plugins: [react(), tailwindcss()],
     define: {
